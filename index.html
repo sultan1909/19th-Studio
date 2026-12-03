@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>19th Studio | Interior and exterior design</title>
+  <meta name="description" content="19th Studio designs homes from the inside out: interiors, gardens, facades and outdoor living.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#2e4a5b">
+  <!-- Keeps Samsung Internet and Chrome's auto-dark mode from inverting the palette -->
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="19th Studio | Interior and exterior design">
+  <meta property="og:description" content="Interiors, gardens, facades and outdoor living, designed as one home.">
+  <!-- Add once the site is live: <meta property="og:image" content="https://YOUR-DOMAIN/images/share.jpg"> -->
+  <link rel="icon" href="images/19th-studio-mark.svg" type="image/svg+xml">
+  <!-- iPhones ignore SVG icons: add a 180x180 PNG here for the home-screen icon -->
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <!-- Once the hero photos exist, uncomment these two so the first slide loads early (phone crop, desktop crop):
+  <link rel="preload" as="image" href="images/hero-garden-flat-mobile.webp" media="(max-width: 760px)">
+  <link rel="preload" as="image" href="images/hero-garden-flat.webp" media="(min-width: 761px)">
+  -->
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- <div class="topbar">
+    <p>Interior and exterior design in Lagos, Nigeria</p>
+    <ul>
+      <li>We reply within two working days</li>
+      <li><a href="https://wa.me/2348086637120">WhatsApp</a></li>
+      <li><a href="mailto:hello@19thstudio.example">hello@19thstudio.example</a></li> <!-- replace with real email -->
+    <!-- </ul>
+  </div> --> 
+
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="19th Studio, home">
+      <!-- Arch mark: left half = inside (dusk), right half = outside (sage), oak dot = the door handle / the sun.
+           Swap this <svg> for your real logo file whenever you have one. -->
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path class="m-in" d="M6 42V22C6 12.6 14 5 23 5v37z"/>
+        <path class="m-out" d="M25 5c10 0 17 7.6 17 17v20H25z"/>
+        <circle class="m-sun" cx="33.5" cy="29" r="3.2"/>
+      </svg>
+      <span class="logo-text">
+        <span class="logo-name">19th Studio</span>
+        <span class="logo-tag">Interior and exterior design</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation menu">
+      <span class="nav-toggle-label">Menu</span><span class="bars" aria-hidden="true"></span>
+    </button>
+
+    <nav id="site-nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a class="btn btn-small" href="#contact">Book a consultation</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!--
+      HERO SLIDESHOW
+      Drop four landscape photos (about 1920x1080, WebP, under 300 KB each) into /images with these names.
+      For phones, also add four portrait crops (about 900x1200, WebP, under 120 KB each) with "-mobile" added
+      to each name, e.g. hero-garden-flat-mobile.webp.
+      Until they exist, the brand-colour gradients show instead, so nothing looks broken.
+      Order alternates inside / outside to match the "Inside" and "Outside" panels below.
+    -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="slide s1"></div>
+        <div class="slide s2"></div>
+        <div class="slide s3"></div>
+        <div class="slide s4"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">Interior &amp; exterior design · Lagos</p>
+        <h1 id="hero-title">Design that carries from the sofa to the <span class="accent">garden gate.</span></h1>
+        <p class="hero-lead">We design interiors and exteriors as one home, so the kitchen, the terrace and the front door all feel like they belong together.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#contact">Book a consultation</a>
+          <a class="btn btn-ghost" href="#projects">See recent projects</a>
+        </div>
+      </div>
+
+      <div class="hero-controls">
+        <div class="hero-captions" aria-hidden="true">
+          <p style="--i:0"><strong>Garden Flat</strong>Inside: living room, Lekki</p>
+          <p style="--i:1"><strong>Octo Parks</strong>Outside: facade, Ilupeju</p>
+          <p style="--i:2"><strong>Terrace Kitchen</strong>Outside: dining, Victoria Island</p>
+          <p style="--i:3"><strong>Studio Loft</strong>Inside: office, Yaba</p>
+        </div>
+        <div class="hero-nav">
+          <ol class="hero-dots" aria-hidden="true">
+            <li style="--i:0"></li><li style="--i:1"></li><li style="--i:2"></li><li style="--i:3"></li>
+          </ol>
+          <button class="hero-pause" type="button" aria-label="Pause slideshow">
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="split">
+      <a class="panel panel-in" href="#services">
+        <span class="panel-title">Inside</span>
+        <span class="panel-text">Layouts, furniture, lighting, colour and joinery.</span>
+      </a>
+      <a class="panel panel-out" href="#services">
+        <span class="panel-title">Outside</span>
+        <span class="panel-text">Facades, gardens, patios, pergolas and paving.</span>
+      </a>
+    </div>
+
+    <ul class="assurances" aria-label="How we work">
+      <li>A site visit before every project</li>
+      <li>A fixed schedule before building starts</li>
+      <li>A weekly report until handover</li>
+      <li>A limited number of projects at a time</li>
+    </ul>
+
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="section-head">
+        <h2 id="services-title">What we do</h2>
+        <p>Hire us for a single room or for the whole property. Every project starts with a site visit.</p>
+      </div>
+      <div class="service-list">
+        <article class="service">
+          <h3>Interior design</h3>
+          <p>Space planning, material and colour schemes, custom furniture and lighting for homes and offices.</p>
+        </article>
+        <article class="service">
+          <h3>Exterior and facade design</h3>
+          <p>Front elevations, cladding, doors, windows and entrances that suit the house and the street.</p>
+        </article>
+        <article class="service">
+          <h3>Landscape and outdoor living</h3>
+          <p>Gardens, terraces, kitchens and seating areas planned for how you use them across the year.</p>
+        </article>
+        <article class="service">
+          <h3>Renovation management</h3>
+          <p>We coordinate contractors, orders and schedules, and report to you weekly until handover.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-tint" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Recent projects</h2>
+        <p>A selection of homes and spaces we have designed across Lagos.</p>
+        <!-- Swap each .project-img div for: <img src="images/NAME.webp" alt="Describe the photo" loading="lazy" width="1200" height="900"> inside a div.project-img -->
+      </div>
+      <div class="project-grid">
+        <figure class="project p1">
+          <div class="project-img" aria-hidden="true"></div>
+          <figcaption><strong>Garden Flat</strong> Living room and courtyard, Lekki</figcaption>
+        </figure>
+        <figure class="project p2">
+          <div class="project-img" aria-hidden="true"></div>
+          <figcaption><strong>Ridge House</strong> Facade and entrance, Ikoyi</figcaption>
+        </figure>
+        <figure class="project p3">
+          <div class="project-img" aria-hidden="true"></div>
+          <figcaption><strong>Terrace Kitchen</strong> Outdoor kitchen and dining, Victoria Island</figcaption>
+        </figure>
+        <figure class="project p4">
+          <div class="project-img" aria-hidden="true"></div>
+          <figcaption><strong>Studio Loft</strong> Open-plan office interior, Yaba</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="process" class="section" aria-labelledby="process-title">
+      <div class="section-head">
+        <h2 id="process-title">How a project runs</h2>
+        <p>Four stages, each ending with a decision from you.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Visit and brief</h3><p>We walk the site, measure it and listen to how you live.</p></li>
+        <li><h3>Concept</h3><p>Mood boards, plans and a first budget for you to review.</p></li>
+        <li><h3>Detailed design</h3><p>Drawings, material samples and a fixed schedule.</p></li>
+        <li><h3>Build and handover</h3><p>We oversee the work and walk you through the finished home.</p></li>
+      </ol>
+    </section>
+
+    <section id="about" class="section section-dark" aria-labelledby="about-title">
+      <div class="about">
+        <div>
+          <h2 id="about-title">A small studio that stays close to every project.</h2>
+          <p>19th Studio is a team of interior designers, architects and landscape designers. We take on a limited number of projects at a time so the people you meet at the start are the people on site at the end.</p>
+        </div>
+        <figure class="quote">
+          <blockquote><p>They treated the house and the garden as one plan. We use every part of it now.</p></blockquote>
+          <figcaption>Client, Garden Flat</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="contact-wrap">
+        <div>
+          <div class="section-head">
+            <h2 id="contact-title">Book a consultation</h2>
+            <p>Tell us about your space. We reply within two working days.</p>
+          </div>
+          <ul class="contact-direct">
+            <li><a href="https://wa.me/2348086637120">Message us on WhatsApp</a></li>
+            <li><a href="mailto:hello@19thstudio.example">hello@19thstudio.example</a></li> <!-- replace with real email -->
+          </ul>
+        </div>
+
+        <!-- Replace YOUR_FORM_ID with the id from formspree.io (or use Netlify Forms / Web3Forms) -->
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+          <input type="hidden" name="_subject" value="New consultation request, 19th Studio">
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label>Name
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>Phone or WhatsApp (optional)
+            <input type="tel" name="phone" autocomplete="tel">
+          </label>
+          <label>Project type
+            <select name="type">
+              <option>Interior</option>
+              <option>Exterior</option>
+              <option>Interior and exterior</option>
+            </select>
+          </label>
+          <label class="wide">Tell us about the project
+            <textarea name="message" rows="5"></textarea>
+          </label>
+          <button class="btn" type="submit">Send request</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-cta">
+      <div>
+        <h2>Have a space in mind?</h2>
+        <p>Tell us about it and we will reply within two working days.</p>
+      </div>
+      <a class="btn btn-light" href="#contact">Book a consultation</a>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#top">19th Studio</a>
+        <p>Interior and exterior design, planned as one home.</p>
+        <ul class="social-links">
+          <li>
+            <a href="mailto:hello@19thstudio.example" aria-label="Email 19th Studio"> <!-- replace with real email -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://wa.me/2348086637120" aria-label="Chat with 19th Studio on WhatsApp"> <!-- replace with the studio number -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><g transform="translate(7.4 7.4) scale(.4)"><path stroke-width="4.5" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></g></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="19th Studio on Instagram"> <!-- replace with the studio's Instagram URL -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer">
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <p class="footer-heading">Services</p>
+        <ul>
+          <li><a href="#services">Interior design</a></li>
+          <li><a href="#services">Exterior and facade design</a></li>
+          <li><a href="#services">Landscape and outdoor living</a></li>
+          <li><a href="#services">Renovation management</a></li>
+        </ul>
+      </div>
+
+      <address class="footer-col footer-contact">
+        <p class="footer-heading">Contact</p>
+        <ul>
+          <li><a href="mailto:hello@19thstudio.example">hello@19thstudio.example</a></li> <!-- replace with real email -->
+          <li><a href="https://wa.me/2348086637120">WhatsApp us</a></li>
+          <li>Lagos, Nigeria</li>
+        </ul>
+      </address>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 19th Studio. All rights reserved.</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu (the menu button appears below 980px; keep this number in sync with styles.css)
+    const MENU_BREAKPOINT = 980;
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('site-nav');
+    const setOpen = (open) => {
+      nav.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+      document.body.classList.toggle('menu-open', open);
+    };
+    toggle.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); toggle.focus(); }
+    });
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.site-header') && nav.classList.contains('open')) setOpen(false);
+    });
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > MENU_BREAKPOINT && nav.classList.contains('open')) setOpen(false);
+    }, { passive: true });
+
+    // Header shadow once the page scrolls
+    const header = document.querySelector('.site-header');
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    // Highlight the nav link for the section in view
+    const navLinks = [...nav.querySelectorAll('a[href^="#"]:not(.btn)')];
+    const byId = new Map(navLinks.map(a => [a.getAttribute('href').slice(1), a]));
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(l => l.removeAttribute('aria-current'));
+        const link = byId.get(en.target.id);
+        if (link) link.setAttribute('aria-current', 'location');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    byId.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+    spy.observe(document.querySelector('.hero')); // the hero has no link, so this clears the highlight
+
+    // Slideshow pause / play (the slideshow itself runs on CSS alone)
+    const hero = document.querySelector('.hero');
+    const pause = document.querySelector('.hero-pause');
+    pause.addEventListener('click', () => {
+      const paused = hero.classList.toggle('is-paused');
+      pause.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+    });
+  </script>
+</body>
+</html>
